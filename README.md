@@ -4,7 +4,12 @@
 
 ## Prospective Dynamic 3D MRI Reconstruction via Latent-Space Motion Tracking from Single Measurement
 
-**CVPR 2026** | [Paper PDF](Prospective_Recon.pdf)
+**CVPR 2026**
+
+[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.html)&nbsp;
+[[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.pdf)&nbsp;
+[[Supp]](https://openaccess.thecvf.com/content/CVPR2026/supplemental/Chen_Prospective_Dynamic_3D_CVPR_2026_supplemental.zip)&nbsp;
+[[BibTeX]](#citation)
 
 This is the official project page of our work **"Prospective Dynamic 3D MRI Reconstruction via Latent-Space Motion Tracking from Single Measurement"**.
 
